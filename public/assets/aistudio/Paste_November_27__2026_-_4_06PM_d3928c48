@@ -1,0 +1,938 @@
+موشن فورج إيه آي
+تَوأَم
+المشروع: MotionForge AI — منصة تحويل الأكواد إلى فيديوهات موشن جرافيك
+أعلن عن بناء تطبيق ويب برازيلي يعمل بشكل حقيقي، حيث يقوم جميع العاملين بتحويل أكواد React وRemotion (TSX) إلى مقاطع فيديو موشن جرافيك بجودة عالية، مع إمكانية مشاهدة الفيديو وندرته وتحميله بصيغة MP4.
+حجم ج:لا تنشر نموذجاً بسعر رمزي أو برمجة وهمية. أنتجت منتجاً حقاً يعمل من البداية إلى النهاية.
+1. الواجهة الرئيسية
+صممت تصميمة رئاسية حديثة ومصممة لتنسيق المونتاج، تصميم دارك مود.
+الاستخدام من:
+محرر أكواد TSX معتمد الأكواد (Syntax Highlighting).
+مساحة لمعاينة الفيديو.
+إعدادات لوحة الفيديو.
+زر تشغيل المعاينة.
+زر البداية للداخل.
+زر تحميل الفيديو.
+نافذة لتسليط الضوء على الأخطاء القديمة.
+2. حماية الفضل
+استخدم محرر موناكو أو محرراً رئاسياً بالمثل.
+رُناتات:
+كتابة ولصق اكواد TSX.
+فتح ملفات TSX من الجهاز.
+تعديل الكود مباشرة.
+تلوين الأكواد و أرقام الأسطر.
+اكتشاف أخطاء TypeScript وReact.
+حفظ الكود في المشروع.
+إمكانية استيراد الصور والملفات الصوتية المستخدمة بالكود.
+3. تحويل الأكواد إلى فيديو
+هذه أهم وظيفة في المشروع.
+استخدم Remotion Engine لخاصية الأكواد الحقيقية إلى الفيديوهات.
+يجب أن يقوم النظام بالخطوات التالية تلقائياً:
+استقلال سيارة TSX.
+التحقق من صحة الكود.
+اكتشاف التكوين
+السنة:
+معرّف التركيب
+القسم.
+معدل الإطارات في الثانية.
+العرض والارتفاع.
+إنشاء مشروع إزالة مؤقتة.
+تثبيت أو توفير الاعتماديات المطلوبة.
+وضع الصور والملفات الصوتية في المسارات الصحيحة.
+تنفيذ عملية التجميع.
+اختيار التركيب صحيح.
+معالجة العرض.
+عرض نسبة تقدم الرندر الرسمي.
+حفظ الفيديو النهائي بصيغة MP4.
+لا تستخدم عملية محاكاة الرندر. يجب أن يتم إنتاج فيديو حقيقي باستخدام Remotion وFFmpeg عند الحاجة.
+4. معاينة الفيديو
+يحتوي أنشئ فيديو برازيلي على:
+الدعم والقياس.
+الجدول الزمني.
+الانتقال إلى إطار معين.
+إعادة تشغيل الفيديو.
+معاينة التغييرات بعد تعديل الكود.
+جودة تحديد المعاينة.
+يجب أن تكون النتاجة ناتجة عن التكوين الحقيقي، وفي صورة محدودة.
+5. إعدادات الفيديو
+إضافة لوحة تحتوي على تحكم:
+1920×1080.
+1080×1920.
+1080×1080.
+معدل الإطارات في الثانية: 24 / 30 / 60.
+اختر مدة الفيديو.
+نقاط الخبرة.
+كامل MP4.
+اختيار جزء المنتج.
+يجب أن تكون الإعدادات متوافقة مع خصائص التركيب، ولا يتم تجاهل إعدادات الكود.
+6. إدارة المشاريع
+أنشئ نظاماً ابتكارياً للمشاريع المبتكرة بـ:
+إنشاء مشروع جديد.
+أرت جين.
+حفظ الفضل.
+فتح المشاريع السابقة.
+امتدادًا.
+استيراد وتصدير المشاريع.
+تعويضات بالملفات و لكنها بكل مشروع.
+7. إدارة أخطاء الرندر
+عندما يفشل الرندر، لا يتم عرض رسالة عامة فقط.
+العمل:
+نوع بعد.
+السطر الذي يحتوي على المشكلة إن توفر.
+السبب س.
+وصفة.
+إمكانية إعادة الرندر بعد الإصلاح.
+يجب التعامل مع الأخطاء مثل:
+الصورة مفقودة.
+لم يتم العثور على الوحدة.
+ملف TSX غير صالح.
+التركيب مفقود.
+مدة غير صالحة.
+فشل التجميع.
+أخطاء في العرض.
+8. البنية التقنية
+استخدم العناصر التالية:
+الواجهة الأمامية: React + TypeScript.
+واجهة المستخدم: Tailwind CSS.
+محرر الأكواد: محرر موناكو.
+محرك الفيديو: Remotion.
+الواجهة الخلفية: Node.js.
+المعالجة: برنامج Remotion Renderer + FFmpeg.
+التخزين: نظام ملفات البحث العلمي والنتائج.
+طريقة تشغيل الرندر تعمل في Backend وليس اندرويد.
+9. التصميم الجيد
+إعلان شمولياً:
+الشريط الجانبي للـ.
+محرر الأكواد في المنتصف.
+مشغل فيديو في الجانب الآخر.
+شريط سفلي لحالة الرندر.
+مؤشر وصول حقيقي.
+رسالة النجاح والفشل تحديد.
+اجعل التصميم سريعاً ومتجاوباً وسهل الاستخدام.
+10. شروط التشغيل الحقيقية
+هذه الشروط إلزامية:
+جميع الأزرار يجب أن تعمل فعلياً.
+لا تضع بيانات تجريبية بدلاً من وظائف حقيقية.
+لا تعرض نسبة رندر وهمية.
+يجب أن أستطيع لصق كود Remotion TSX وتشغيله.
+يجب أن أستطيع استخدام الصور المحلية داخل الفيديو.
+يجب أن أستطيع تصدير MP4 وتشغيله خارج التطبيق.
+يجب أن أستطيع تحميل الفيديو النهائي.
+يجب أن يتعامل النظام مع المشاريع الكبيرة دون تجميد الواجهة.
+أضف معالجة للأخطاء وسجلات تشغيل واضحة.
+لا تكتفِ بإنشاء التصميم، بل نفّذ واختبر جميع الوظائف.
+11. خطة التنفيذ والاختبار
+ابدأ ببناء محرك الرندر أولاً، ثم اربطه بالواجهة.
+اختبر التطبيق باستخدام ك
+Node.js Changelog
+Select a Node.js version below to view the changelog history:
+Node.js 20 Long Term Support
+Node.js 19 End-of-Life
+Node.js 18 Long Term Support
+Node.js 17 End-of-Life
+Node.js 16 End-of-Life
+Node.js 15 End-of-Life
+Node.js 14 End-of-Life
+Node.js 13 End-of-Life
+Node.js 12 End-of-Life
+Node.js 11 End-of-Life
+Node.js 10 End-of-Life
+Node.js 9 End-of-Life
+Node.js 8 End-of-Life
+Node.js 7 End-of-Life
+Node.js 6 End-of-Life
+Node.js 5 End-of-Life
+Node.js 4 End-of-Life
+io.js End-of-Life
+Node.js 0.12 End-of-Life
+Node.js 0.10 End-of-Life
+Archive
+Please use the following table to find the changelog for a specific Node.js
+release.
+<table>
+<tr>
+<th title="دعم طويل الأمد حتى أبريل 2026"><a href="doc/changelogs/CHANGELOG_V20.md">20</a> (دعم طويل الأمد)</
+th> <th title="دعم طويل الأمد حتى أبريل 2025"><a href="doc/changelogs/CHANGELOG_V18.md">18</a> (دعم طويل الأمد)</
+th> <th title="دعم طويل الأمد حتى سبتمبر 2023"><a href="doc/changelogs/CHANGELOG_V16.md">16</a> (دعم طويل الأمد) </th>
+</tr>
+<tr>
+<td valign="top">
+<b><a href="doc/changelogs/CHANGELOG_V20.md#20.10.0">20.10.0</a></b><br/>
+<a <a href="doc/changelogs/CHANGELOG_V20.md#20.9.0">20.9.0</a><br/>
+<a href="doc/changelogs/CHANGELOG_V20.md#20.8.1">20.8.1</a><br/>
+<a href="doc/changelogs/CHANGELOG_V20.md#20.8.0">20.8.0</a><br/>
+<a href="doc/changelogs/CHANGELOG_V20.md#20.7.0">20.7.0</a><br/>
+<a href="doc/changelogs/CHANGELOG_V20.md#20.6.1">20.6.1</a><br/>
+<a <a href="doc/changelogs/CHANGELOG_V20.md#20.6.0">20.6.0</a><br/>
+<a href="doc/changelogs/CHANGELOG_V20.md#20.5.1">20.5.1</a><br/>
+<a href="doc/changelogs/CHANGELOG_V20.md#20.5.0">20.5.0</a><br/>
+<a href="doc/changelogs/CHANGELOG_V20.md#20.4.0">20.4.0</a><br/>
+<a href="doc/changelogs/CHANGELOG_V20.md#20.3.1">20.3.1</a><br/>
+<a <a href="doc/changelogs/CHANGELOG_V20.md#20.3.0">20.3.0</a><br/>
+<a href="doc/changelogs/CHANGELOG_V20.md#20.2.0">20.2.0</a><br/>
+<a href="doc/changelogs/CHANGELOG_V20.md#20.1.0">20.1.0</a><br/>
+<a href="doc/changelogs/CHANGELOG_V20.md#20.0.0">20.0.0</a><br/>
+</td>
+<td valign="top">
+<b><a href="doc/changelogs/CHANGELOG_V18.md#18.15.0">18.15.0</a></b><br/>
+<a <a href="doc/changelogs/CHANGELOG_V18.md#18.14.2">18.14.2</a><br/>
+<a href="doc/changelogs/CHANGELOG_V18.md#18.14.1">18.14.1</a><br/>
+<a href="doc/changelogs/CHANGELOG_V18.md#18.14.0">18.14.0</a><br/>
+<a href="doc/changelogs/CHANGELOG_V18.md#18.13.0">18.13.0</a><br/>
+<a href="doc/changelogs/CHANGELOG_V18.md#18.12.1">18.12.1</a><br/>
+<a href="doc/changelogs/CHANGELOG_V18.md#18.12.0">18.12.0</a><br/>
+<a href="doc/changelogs/CHANGELOG_V18.md#18.11.0">18.11.0</a><br/>
+<a href="doc/changelogs/CHANGELOG_V18.md#18.10.0">18.10.0</a><br/>
+<a href="doc/changelogs/CHANGELOG_V18.md#18.9.1">18.9.1</a><br/>
+<a href="doc/changelogs/CHANGELOG_V18.md#18.9.0">18.9.0</a><br/>
+<a href="doc/changelogs/CHANGELOG_V18.md#18.8.0">18.8.0</a><br/>
+<a <a href="doc/changelogs/CHANGELOG_V18.md#18.7.0">18.7.0</a><br/>
+<a href="doc/changelogs/CHANGELOG_V18.md#18.6.0">18.6.0</a><br/>
+<a href="doc/changelogs/CHANGELOG_V18.md#18.5.0">18.5.0</a><br/>
+<a href="doc/changelogs/CHANGELOG_V18.md#18.4.0">18.4.0</a><br/>
+<a href="doc/changelogs/CHANGELOG_V18.md#18.3.0">18.3.0</a><br/>
+<a href="doc/changelogs/CHANGELOG_V18.md#18.2.0">18.2.0</a><br/>
+<a href="doc/changelogs/CHANGELOG_V18.md#18.1.0">18.1.0</a><br/>
+<a href="doc/changelogs/CHANGELOG_V18.md#18.0.0">18.0.0</a><br/>
+</td>
+<td valign="top">
+<b><a href="doc/changelogs/CHANGELOG_V16.md#16.20.0">16.20.0</a></b><br/>
+<a href="doc/changelogs/CHANGELOG_V16.md#16.19.1">16.19.1</a><br/>
+<a <a href="doc/changelogs/CHANGELOG_V16.md#16.19.0">16.19.0</a><br/>
+<a href="doc/changelogs/CHANGELOG_V16.md#16.18.1">16.18.1</a><br/>
+<a href="doc/changelogs/CHANGELOG_V16.md#16.18.0">16.18.0</a><br/>
+<a href="doc/changelogs/CHANGELOG_V16.md#16.17.1">16.17.1</a><br/>
+<a href="doc/changelogs/CHANGELOG_V16.md#16.17.0">16.17.0</a><br/>
+<a <a href="doc/changelogs/CHANGELOG_V16.md#16.16.0">16.16.0</a><br/>
+<a href="doc/changelogs/CHANGELOG_V16.md#16.15.1">16.15.1</a><br/>
+<a href="doc/changelogs/CHANGELOG_V16.md#16.15.0">16.15.0</a><br/>
+<a href="doc/changelogs/CHANGELOG_V16.md#16.14.2">16.14.2</a><br/>
+<a href="doc/changelogs/CHANGELOG_V16.md#16.14.1">16.14.1</a><br/>
+<a <a href="doc/changelogs/CHANGELOG_V16.md#16.14.0">16.14.0</a><br/>
+<a href="doc/changelogs/CHANGELOG_V16.md#16.13.2">16.13.2</a><br/>
+<a href="doc/changelogs/CHANGELOG_V16.md#16.13.1">16.13.1</a><br/>
+<a href="doc/changelogs/CHANGELOG_V16.md#16.13.0">16.13.0</a><br/>
+<a href="doc/changelogs/CHANGELOG_V16.md#16.12.0">16.12.0</a><br/>
+<a <a href="doc/changelogs/CHANGELOG_V16.md#16.11.1">16.11.1</a><br/>
+<a href="doc/changelogs/CHANGELOG_V16.md#16.11.0">16.11.0</a><br/>
+<a href="doc/changelogs/CHANGELOG_V16.md#16.10.0">16.10.0</a><br/>
+<a href="doc/changelogs/CHANGELOG_V16.md#16.9.1">16.9.1</a><br/>
+<a href="doc/changelogs/CHANGELOG_V16.md#16.9.0">16.9.0</a><br/>
+<a <a href="doc/changelogs/CHANGELOG_V16.md#16.8.0">16.8.0</a><br/>
+<a href="doc/changelogs/CHANGELOG_V16.md#16.7.0">16.7.0</a><br/>
+<a href="doc/changelogs/CHANGELOG_V16.md#16.6.2">16.6.2</a><br/>
+<a href="doc/changelogs/CHANGELOG_V16.md#16.6.1">16.6.1</a><br/>
+<a href="doc/changelogs/CHANGELOG_V16.md#16.6.0">16.6.0</a><br/>
+<a href="doc/changelogs/CHANGELOG_V16.md#16.5.0">16.5.0</a><br/>
+<a href="doc/changelogs/CHANGELOG_V16.md#16.4.2">16.4.2</a><br/>
+<a href="doc/changelogs/CHANGELOG_V16.md#16.4.1">16.4.1</a><br/>
+<a <a href="doc/changelogs/CHANGELOG_V16.md#16.4.0">16.4.0</a><br/>
+<a href="doc/changelogs/CHANGELOG_V16.md#16.3.0">16.3.0</a><br/>
+<a href="doc/changelogs/CHANGELOG_V16.md#16.2.0">16.2.0</a><br/>
+<a href="doc/changelogs/CHANGELOG_V16.md#16.1.0">16.1.0</a><br/>
+<a href="doc/changelogs/CHANGELOG_V16.md#16.0.0">16.0.0</a><br/>
+</td>
+</tr>
+</table>
+ملحوظات
+الخطة دعم طويلة الأمد لـ Node.jsأغطية
+إصدارات LTS.
+إصدارات الإصدار فيعريضالنصوص هي أحدث الإصدارات المدعومة.
+2016-05-06، الإصدار 0.12.14 (صيانة)، @rvagg
+<a href="doc/changelogs/CHANGELOG_V012.md#0.12.14"> تم نقلها إلى doc/changelogs/CHANGELOG_V012.md#0.12.14 </a> .
+2016-05-06، الإصدار 0.10.45 (صيانة)، @rvagg
+<a href="doc/changelogs/CHANGELOG_V010.md#0.10.45"> تم نقلها إلى doc/changelogs/CHANGELOG_V010.md#0.10.45 </a> .
+2016-05-05، الإصدار 6.1.0 (الحالي)، @Fishrock123
+<a href="doc/changelogs/CHANGELOG_V6.md#6.1.0"> تم نقله إلى doc/changelogs/CHANGELOG_V6.md#6.1.0 </a> .
+2016-05-05، الإصدار 5.11.1 (مستقر)، @evanlucas
+<a href="doc/changelogs/CHANGELOG_V5.md#5.11.1"> تم نقله إلى doc/changelogs/CHANGELOG_V5.md#5.11.1 </a> .
+2016-05-05، الإصدار 4.4.4 'Argon' (LTS)، @thealphanerd
+<a href="doc/changelogs/CHANGELOG_V4.md#4.4.4"> تم نقله إلى doc/changelogs/CHANGELOG_V4.md#4.4.4 </a> .
+2016-04-26، الإصدار 6.0.0 (الحالي)، @jasnell
+<a href="doc/changelogs/CHANGELOG_V6.md#6.0.0"> تم نقله إلى doc/changelogs/CHANGELOG_V6.md#6.0.0 </a> .
+٢٠١٦-٠٤-٢٠، الإصدار ٥.١١.٠ (مستقر)، @thealphanerd
+<a href="doc/changelogs/CHANGELOG_V5.md#5.11.0"> تم نقله إلى doc/changelogs/CHANGELOG_V5.md#5.11.0 </a> .
+2016-04-05، الإصدار 5.10.1 (مستقر)، @thealphanerd
+<a href="doc/changelogs/CHANGELOG_V5.md#5.10.1"> تم نقله إلى doc/changelogs/CHANGELOG_V5.md#5.10.1 </a> .
+31-03-2016، الإصدار 0.10.44 (صيانة)، @rvagg
+<a href="doc/changelogs/CHANGELOG_V010.md#0.10.44"> تم نقلها إلى doc/changelogs/CHANGELOG_V010.md#0.10.44 </a> .
+31 مارس 2016، الإصدار 5.10.0 (مستقر)، @evanlucas
+<a href="doc/changelogs/CHANGELOG_V5.md#5.10.0"> تم نقله إلى doc/changelogs/CHANGELOG_V5.md#5.10.0 </a> .
+31-03-2016، الإصدار 4.4.2 "أرجون" (LTS)، @thealphanerd
+<a href="doc/changelogs/CHANGELOG_V4.md#4.4.2"> تم نقله إلى doc/changelogs/CHANGELOG_V4.md#4.4.2 </a> .
+31-03-2016، الإصدار 0.12.13 (LTS)، @rvagg
+<a href="doc/changelogs/CHANGELOG_V012.md#0.12.13"> تم نقلها إلى doc/changelogs/CHANGELOG_V012.md#0.12.13 </a> .
+23-03-2016، الإصدار 5.9.1 (مستقر)، @Fishrock123
+<a href="doc/changelogs/CHANGELOG_V5.md#5.9.1">Moved to doc/changelogs/CHANGELOG_V5.md#5.9.1</a>.
+2016-03-22, Version 4.4.1 'Argon' (LTS), @thealphanerd
+<a href="doc/changelogs/CHANGELOG_V4.md#4.4.1">Moved to doc/changelogs/CHANGELOG_V4.md#4.4.1</a>.
+2016-03-16, Version 5.9.0 (Stable), @evanlucas
+<a href="doc/changelogs/CHANGELOG_V5.md#5.9.0">Moved to doc/changelogs/CHANGELOG_V5.md#5.9.0</a>.
+2016-03-08, Version 5.8.0 (Stable), @Fishrock123
+<a href="doc/changelogs/CHANGELOG_V5.md#5.8.0">Moved to doc/changelogs/CHANGELOG_V5.md#5.8.0</a>.
+2016-03-08, Version 4.4.0 'Argon' (LTS), @thealphanerd
+<a href="doc/changelogs/CHANGELOG_V4.md#4.4.0">Moved to doc/changelogs/CHANGELOG_V4.md#4.4.0</a>.
+2016-03-08, Version 0.12.12 (LTS), @rvagg
+<a href="doc/changelogs/CHANGELOG_V012.md#0.12.12">Moved to doc/changelogs/CHANGELOG_V012.md#0.12.12</a>.
+2016-03-03, Version 0.12.11 (LTS), @rvagg
+<a href="doc/changelogs/CHANGELOG_V012.md#0.12.11">Moved to doc/changelogs/CHANGELOG_V012.md#0.12.11</a>.
+2016-03-02, Version 5.7.1 (Stable), @Fishrock123
+<a href="doc/changelogs/CHANGELOG_V5.md#5.7.1">Moved to doc/changelogs/CHANGELOG_V5.md#5.7.1</a>.
+2016-03-02, Version 4.3.2 'Argon' (LTS), @thealphanerd
+<a href="doc/changelogs/CHANGELOG_V4.md#4.3.2">Moved to doc/changelogs/CHANGELOG_V4.md#4.3.2</a>.
+2016-02-23, Version 5.7.0 (Stable), @rvagg
+<a href="doc/changelogs/CHANGELOG_V5.md#5.7.0">Moved to doc/changelogs/CHANGELOG_V5.md#5.7.0</a>.
+2016-02-16, Version 4.3.1 'Argon' (LTS), @thealphanerd
+<a href="doc/changelogs/CHANGELOG_V4.md#4.3.1">Moved to doc/changelogs/CHANGELOG_V4.md#4.3.1</a>.
+2016-02-09, Version 5.6.0 (Stable), @jasnell
+<a href="doc/changelogs/CHANGELOG_V5.md#5.6.0">Moved to doc/changelogs/CHANGELOG_V5.md#5.6.0</a>.
+2016-02-09, Version 4.3.0 'Argon' (LTS), @jasnell
+<a href="doc/changelogs/CHANGELOG_V4.md#4.3.0">Moved to doc/changelogs/CHANGELOG_V4.md#4.3.0</a>.
+2016-02-09, Version 0.12.10 (LTS), @jasnell
+<a href="doc/changelogs/CHANGELOG_V012.md#0.12.10">Moved to doc/changelogs/CHANGELOG_V012.md#0.12.10</a>.
+2016-02-09, Version 0.10.42 (Maintenance), @jasnell
+<a href="doc/changelogs/CHANGELOG_V010.md#0.10.42">Moved to doc/changelogs/CHANGELOG_V010.md#0.10.42</a>.
+2016-01-21, Version 4.2.6 'Argon' (LTS), @TheAlphaNerd
+<a href="doc/changelogs/CHANGELOG_V4.md#4.2.6">Moved to doc/changelogs/CHANGELOG_V4.md#4.2.6</a>.
+2016-01-20, Version 5.5.0 (Stable), @evanlucas
+<a href="doc/changelogs/CHANGELOG_V5.md#5.5.0">Moved to doc/changelogs/CHANGELOG_V5.md#5.5.0</a>.
+2016-01-20, Version 4.2.5 'Argon' (LTS), @TheAlphaNerd
+<a href="doc/changelogs/CHANGELOG_V4.md#4.2.5">Moved to doc/changelogs/CHANGELOG_V4.md#4.2.5</a>.
+2016-01-12, Version 5.4.1 (Stable), @TheAlphaNerd
+<a href="doc/changelogs/CHANGELOG_V5.md#5.4.1">Moved to doc/changelogs/CHANGELOG_V5.md#5.4.1</a>.
+2016-01-06, Version 5.4.0 (Stable), @Fishrock123
+<a href="doc/changelogs/CHANGELOG_V5.md#5.4.0">Moved to doc/changelogs/CHANGELOG_V5.md#5.4.0</a>.
+2015-12-23, Version 4.2.4 'Argon' (LTS), @jasnell
+<a href="doc/changelogs/CHANGELOG_V4.md#4.2.4">Moved to doc/changelogs/CHANGELOG_V4.md#4.2.4</a>.
+2015-12-16, Version 5.3.0 (Stable), @cjihrig
+<a href="doc/changelogs/CHANGELOG_V5.md#5.3.0">Moved to doc/changelogs/CHANGELOG_V5.md#5.3.0</a>.
+2015-12-09, Version 5.2.0 (Stable), @rvagg
+<a href="doc/changelogs/CHANGELOG_V5.md#5.2.0">Moved to doc/changelogs/CHANGELOG_V5.md#5.2.0</a>.
+2015-12-04, Version 5.1.1 (Stable), @rvagg
+<a href="doc/changelogs/CHANGELOG_V5.md#5.1.1">Moved to doc/changelogs/CHANGELOG_V5.md#5.1.1</a>.
+2015-12-04, Version 4.2.3 'Argon' (LTS), @rvagg
+<a href="doc/changelogs/CHANGELOG_V4.md#4.2.3">Moved to doc/changelogs/CHANGELOG_V4.md#4.2.3</a>.
+2015-12-04, Version 0.12.9 (LTS), @rvagg
+<a href="doc/changelogs/CHANGELOG_V012.md#0.12.9">Moved to doc/changelogs/CHANGELOG_V012.md#0.12.9</a>.
+2015-12-04, Version 0.10.41 (Maintenance), @rvagg
+<a href="doc/changelogs/CHANGELOG_V010.md#0.10.41">Moved to doc/changelogs/CHANGELOG_V010.md#0.10.41</a>.
+2015.11.25, Version 0.12.8 (LTS), @rvagg
+<a href="doc/changelogs/CHANGELOG_V012.md#0.12.8">Moved to doc/changelogs/CHANGELOG_V012.md#0.12.8</a>.
+2015-11-17, Version 5.1.0 (Stable), @Fishrock123
+<a href="doc/changelogs/CHANGELOG_V5.md#5.1.0">Moved to doc/changelogs/CHANGELOG_V5.md#5.1.0</a>.
+2015-11-03, Version 4.2.2 'Argon' (LTS), @jasnell
+<a href="doc/changelogs/CHANGELOG_V4.md#4.2.2">Moved to doc/changelogs/CHANGELOG_V4.md#4.2.2</a>.
+2015-10-29, Version 5.0.0 (Stable), @rvagg
+<a href="doc/changelogs/CHANGELOG_V5.md#5.0.0">Moved to doc/changelogs/CHANGELOG_V5.md#5.0.0</a>.
+2015-10-13, Version 4.2.1 'Argon' (LTS), @jasnell
+<a href="doc/changelogs/CHANGELOG_V4.md#4.2.1">Moved to doc/changelogs/CHANGELOG_V4.md#4.2.1</a>.
+2015-10-07, Version 4.2.0 'Argon' (LTS), @jasnell
+<a href="doc/changelogs/CHANGELOG_V4.md#4.2.0">Moved to doc/changelogs/CHANGELOG_V4.md#4.2.0</a>.
+2015-10-05, Version 4.1.2 (Stable), @rvagg
+<a href="doc/changelogs/CHANGELOG_V4.md#4.1.2">Moved to doc/changelogs/CHANGELOG_V4.md#4.1.2</a>.
+2015-09-22, Version 4.1.1 (Stable), @rvagg
+<a href="doc/changelogs/CHANGELOG_V4.md#4.1.1">Moved to doc/changelogs/CHANGELOG_V4.md#4.1.1</a>.
+2015-09-17, Version 4.1.0 (Stable), @Fishrock123
+<a href="doc/changelogs/CHANGELOG_V4.md#4.1.0">Moved to doc/changelogs/CHANGELOG_V4.md#4.1.0</a>.
+2015-09-15, io.js Version 3.3.1 @rvagg
+<a href="doc/changelogs/CHANGELOG_IOJS.md#3.3.1">Moved to doc/changelogs/CHANGELOG_IOJS.md#3.3.1</a>.
+2015-09-08, Version 4.0.0 (Stable), @rvagg
+<a href="doc/changelogs/CHANGELOG_V4.md#4.0.0">Moved to doc/changelogs/CHANGELOG_V6.md#6.0.0</a>.
+2015-09-02, Version 3.3.0, @rvagg
+<a href="doc/changelogs/CHANGELOG_IOJS.md#3.3.0">Moved to doc/changelogs/CHANGELOG_IOJS.md#3.3.0</a>.
+2015-08-25, Version 3.2.0, @rvagg
+<a href="doc/changelogs/CHANGELOG_IOJS.md#3.2.0">Moved to doc/changelogs/CHANGELOG_IOJS.md#3.2.0</a>.
+2015-08-18, Version 3.1.0, @Fishrock123
+<a href="doc/changelogs/CHANGELOG_IOJS.md#3.1.0">Moved to doc/changelogs/CHANGELOG_IOJS.md#3.1.0</a>.
+2015-08-04, Version 3.0.0, @rvagg
+<a href="doc/changelogs/CHANGELOG_IOJS.md#3.0.0">Moved to doc/changelogs/CHANGELOG_IOJS.md#3.0.0</a>.
+2015-07-28, Version 2.5.0, @cjihrig
+<a href="doc/changelogs/CHANGELOG_IOJS.md#2.5.0">Moved to doc/changelogs/CHANGELOG_IOJS.md#2.5.0</a>.
+2015-07-17, Version 2.4.0, @Fishrock123
+<a href="doc/changelogs/CHANGELOG_IOJS.md#2.4.0">Moved to doc/changelogs/CHANGELOG_IOJS.md#2.4.0</a>.
+2015-07-09, Version 2.3.4, @Fishrock123
+<a href="doc/changelogs/CHANGELOG_IOJS.md#2.3.4">Moved to doc/changelogs/CHANGELOG_IOJS.md#2.3.4</a>.
+2015-07-09, Version 1.8.4, @Fishrock123
+<a href="doc/changelogs/CHANGELOG_IOJS.md#1.8.4">Moved to doc/changelogs/CHANGELOG_IOJS.md#1.8.4</a>.
+2015-07-09, Version 0.12.7 (Stable)
+<a href="doc/changelogs/CHANGELOG_V012.md#0.12.7">Moved to doc/changelogs/CHANGELOG_V012.md#0.12.7</a>.
+2015-07-04, Version 2.3.3, @Fishrock123
+<a href="doc/changelogs/CHANGELOG_IOJS.md#2.3.3">Moved to doc/changelogs/CHANGELOG_IOJS.md#2.3.3</a>.
+2015-07-04, Version 1.8.3, @rvagg
+<a href="doc/changelogs/CHANGELOG_IOJS.md#1.8.3">Moved to doc/changelogs/CHANGELOG_IOJS.md#1.8.3</a>.
+2015-07-03, Version 0.12.6 (Stable)
+<a href="doc/changelogs/CHANGELOG_V012.md#0.12.6">Moved to doc/changelogs/CHANGELOG_V012.md#0.12.6</a>.
+2015-07-01, Version 2.3.2, @rvagg
+<a href="doc/changelogs/CHANGELOG_IOJS.md#2.3.2">Moved to doc/changelogs/CHANGELOG_IOJS.md#2.3.2</a>.
+2015-06-23, Version 2.3.1, @rvagg
+<a href="doc/changelogs/CHANGELOG_IOJS.md#2.3.1">Moved to doc/changelogs/CHANGELOG_IOJS.md#2.3.1</a>.
+2015-06-22, Version 0.12.5 (Stable)
+<a href="doc/changelogs/CHANGELOG_V012.md#0.12.5">Moved to doc/changelogs/CHANGELOG_V012.md#0.12.5</a>.
+2015-06-18, Version 0.10.39 (Maintenance)
+<a href="doc/changelogs/CHANGELOG_V010.md#0.10.39">Moved to doc/changelogs/CHANGELOG_V010.md#0.10.39</a>.
+2015-06-13, Version 2.3.0, @rvagg
+<a href="doc/changelogs/CHANGELOG_IOJS.md#2.3.0">Moved to doc/changelogs/CHANGELOG_IOJS.md#2.3.0</a>.
+2015-06-01, Version 2.2.1, @rvagg
+<a href="doc/changelogs/CHANGELOG_IOJS.md#2.2.1">Moved to doc/changelogs/CHANGELOG_IOJS.md#2.2.1</a>.
+2015-05-31, Version 2.2.0, @rvagg
+<a href="doc/changelogs/CHANGELOG_IOJS.md#2.2.0"> تم نقله إلى doc/changelogs/CHANGELOG_IOJS.md#2.2.0 </a> .
+24-05-2015، الإصدار 2.1.0، @rvagg
+<a href="doc/changelogs/CHANGELOG_IOJS.md#2.1.0"> تم نقله إلى doc/changelogs/CHANGELOG_IOJS.md#2.1.0 </a> .
+2015-05-22، الإصدار 0.12.4 (مستقر)
+<a href="doc/changelogs/CHANGELOG_V012.md#0.12.4"> تم نقله إلى doc/changelogs/CHANGELOG_V012.md#0.12.4 </a> .
+١٧ مايو ٢٠١٥، الإصدار ١.٨.٢، @rvagg
+<a href="doc/changelogs/CHANGELOG_IOJS.md#1.8.2"> تم نقله إلى doc/changelogs/CHANGELOG_IOJS.md#1.8.2 </a> .
+15-05-2015، الإصدار 2.0.2، @Fishrock123
+<a href="doc/changelogs/CHANGELOG_IOJS.md#2.0.2"> تم نقله إلى doc/changelogs/CHANGELOG_IOJS.md#2.0.2 </a> .
+2015-05-13، الإصدار 0.12.3 (مستقر)
+<a href="doc/changelogs/CHANGELOG_V012.md#0.12.3"> تم نقله إلى doc/changelogs/CHANGELOG_V012.md#0.12.3 </a> .
+2015-05-07، الإصدار 2.0.1، @rvagg
+<a href="doc/changelogs/CHANGELOG_IOJS.md#2.0.1"> تم نقله إلى doc/changelogs/CHANGELOG_IOJS.md#2.0.1 </a> .
+2015-05-04، الإصدار 2.0.0، @rvagg
+<a href="doc/changelogs/CHANGELOG_IOJS.md#2.0.0"> تم نقله إلى doc/changelogs/CHANGELOG_IOJS.md#2.0.0 </a> .
+٢٠١٥-٠٤-٢٠، الإصدار ١.٨.١، @chrisdickinson
+<a href="doc/changelogs/CHANGELOG_IOJS.md#1.8.1"> تم نقله إلى doc/changelogs/CHANGELOG_IOJS.md#1.8.1 </a> .
+١٤ أبريل ٢٠١٥، الإصدار ١.٧.١، @rvagg
+<a href="doc/changelogs/CHANGELOG_IOJS.md#1.7.1"> تم نقله إلى doc/changelogs/CHANGELOG_IOJS.md#1.7.1 </a> .
+١٤ أبريل ٢٠١٥، الإصدار ١.٧.٠، @rvagg
+<a href="doc/changelogs/CHANGELOG_IOJS.md#1.7.0"> تم نقله إلى doc/changelogs/CHANGELOG_IOJS.md#1.7.0 </a> .
+2015-04-06، الإصدار 1.6.4، @Fishrock123
+<a href="doc/changelogs/CHANGELOG_IOJS.md#1.6.4"> تم نقله إلى doc/changelogs/CHANGELOG_IOJS.md#1.6.4 </a> .
+31-03-2015، الإصدار 1.6.3، @rvagg
+<a href="doc/changelogs/CHANGELOG_IOJS.md#1.6.3"> تم نقله إلى doc/changelogs/CHANGELOG_IOJS.md#1.6.3 </a> .
+2015-03-31، الإصدار 0.12.2 (مستقر)
+<a href="doc/changelogs/CHANGELOG_V012.md#0.12.2"> تم نقله إلى doc/changelogs/CHANGELOG_V012.md#0.12.2 </a> .
+23-03-2015، الإصدار 1.6.2، @rvagg
+<a href="doc/changelogs/CHANGELOG_IOJS.md#1.6.2"> تم نقله إلى doc/changelogs/CHANGELOG_IOJS.md#1.6.2 </a> .
+2015-03-23، الإصدار 0.12.1 (مستقر)
+<a href="doc/changelogs/CHANGELOG_V012.md#0.12.1"> تم نقله إلى doc/changelogs/CHANGELOG_V012.md#0.12.1 </a> .
+2015-03-23، الإصدار 0.10.38 (صيانة)
+<a href="doc/changelogs/CHANGELOG_V010.md#0.10.38"> تم نقلها إلى doc/changelogs/CHANGELOG_V010.md#0.10.38 </a> .
+٢٠١٥-٠٣-٢٠، الإصدار ١.٦.١، @rvagg
+<a href="doc/changelogs/CHANGELOG_IOJS.md#1.6.1"> تم نقله إلى doc/changelogs/CHANGELOG_IOJS.md#1.6.1 </a> .
+١٩ مارس ٢٠١٥، الإصدار ١.٦.٠، @chrisdickinson
+<a href="doc/changelogs/CHANGELOG_IOJS.md#1.6.0"> تم نقله إلى doc/changelogs/CHANGELOG_IOJS.md#1.6.0 </a> .
+2015-03-11، الإصدار 0.10.37 (صيانة)
+<a href="doc/changelogs/CHANGELOG_V010.md#0.10.37"> تم نقلها إلى doc/changelogs/CHANGELOG_V010.md#0.10.37 </a> .
+9 مارس 2015، الإصدار 1.5.1، @rvagg
+<a href="doc/changelogs/CHANGELOG_IOJS.md#1.5.1"> تم نقله إلى doc/changelogs/CHANGELOG_IOJS.md#1.5.1 </a> .
+2015-03-06، الإصدار 1.5.0، @rvagg
+<a href="doc/changelogs/CHANGELOG_IOJS.md#1.5.0"> تم نقله إلى doc/changelogs/CHANGELOG_IOJS.md#1.5.0 </a> .
+2015-03-02، الإصدار 1.4.3، @rvagg
+<a href="doc/changelogs/CHANGELOG_IOJS.md#1.4.3"> تم نقله إلى doc/changelogs/CHANGELOG_IOJS.md#1.4.3 </a> .
+28-02-2015، الإصدار 1.4.2، @rvagg
+<a href="doc/changelogs/CHANGELOG_IOJS.md#1.4.2"> تم نقله إلى doc/changelogs/CHANGELOG_IOJS.md#1.4.2 </a> .
+2015-02-26، الإصدار 1.4.1، @rvagg
+<a href="doc/changelogs/CHANGELOG_IOJS.md#1.4.1"> تم نقله إلى doc/changelogs/CHANGELOG_IOJS.md#1.4.1 </a> .
+٢٠١٥-٠٢-٢٠، الإصدار ١.٣.٠، @rvagg
+<a href="doc/changelogs/CHANGELOG_IOJS.md#1.3.0"> تم نقله إلى doc/changelogs/CHANGELOG_IOJS.md#1.3.0 </a> .
+10 فبراير 2015، الإصدار 1.2.0، @rvagg
+<a href="doc/changelogs/CHANGELOG_IOJS.md#1.2.0"> تم نقله إلى doc/changelogs/CHANGELOG_IOJS.md#1.2.0 </a> .
+2015-02-06، الإصدار 0.12.0 (مستقر)
+<a href="doc/changelogs/CHANGELOG_V012.md#0.12.0"> تم نقلها إلى doc/changelogs/CHANGELOG_V012.md#0.12.0 </a> .
+2015-02-03، الإصدار 1.1.0، @chrisdickinson
+<a href="doc/changelogs/CHANGELOG_IOJS.md#1.1.0"> تم نقله إلى doc/changelogs/CHANGELOG_IOJS.md#1.1.0 </a> .
+2015-01-26، الإصدار 0.10.36 (مستقر)
+<a href="doc/changelogs/CHANGELOG_V010.md#0.10.36"> تم نقلها إلى doc/changelogs/CHANGELOG_V010.md#0.10.36 </a> .
+24-01-2015، الإصدار 1.0.4، @rvagg
+<a href="doc/changelogs/CHANGELOG_IOJS.md#1.0.4"> تم نقله إلى doc/changelogs/CHANGELOG_IOJS.md#1.0.4 </a> .
+٢٠١٥-٠١-٢٠، الإصدار ١.٠.٣، @rvagg
+<a href="doc/changelogs/CHANGELOG_IOJS.md#1.0.3"> تم نقله إلى doc/changelogs/CHANGELOG_IOJS.md#1.0.3 </a> .
+١٦ يناير ٢٠١٥، الإصدار ١.٠.٢، @rvagg
+<a href="doc/changelogs/CHANGELOG_IOJS.md#1.0.2"> تم نقله إلى doc/changelogs/CHANGELOG_IOJS.md#1.0.2 </a> .
+١٤ يناير ٢٠١٥، الإصدار ١.٠.١، @rvagg
+<a href="doc/changelogs/CHANGELOG_IOJS.md#1.0.1"> تم نقله إلى doc/changelogs/CHANGELOG_IOJS.md#1.0.1 </a> .
+24/09/2014، الإصدار 0.11.14 (غير مستقر)
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.11.14"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.11.14 </a> .
+2014.05.01، الإصدار 0.11.13 (غير مستقر)
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.11.13"> تم نقلها إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.11.13 </a> .
+2014.03.11، الإصدار 0.11.12 (غير مستقر)
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.11.12"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.11.12 </a> .
+29/01/2014، الإصدار 0.11.11 (غير مستقر)
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.11.11"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.11.11 </a> .
+2013.12.31، الإصدار 0.11.10 (غير مستقر)
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.11.10"> تم نقلها إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.11.10 </a> .
+2013.11.20، الإصدار 0.11.9 (غير مستقر)
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.11.9"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.11.9 </a> .
+2013.10.30، الإصدار 0.11.8 (غير مستقر)
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.11.8"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.11.8 </a> .
+2013.08.21، الإصدار 0.11.7 (غير مستقر)
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.11.7"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.11.7 </a> .
+2013.08.21، الإصدار 0.11.6 (غير مستقر)
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.11.6"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.11.6 </a> .
+2013.08.06، الإصدار 0.11.5 (غير مستقر)
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.11.5"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.11.5 </a> .
+2013.07.12، الإصدار 0.11.4 (غير مستقر)
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.11.4"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.11.4 </a> .
+2013.06.26، الإصدار 0.11.3 (غير مستقر)
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.11.3"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.11.3 </a> .
+2013.05.13، الإصدار 0.11.2 (غير مستقر)
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.11.2"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.11.2 </a> .
+2013.04.19، الإصدار 0.11.1 (غير مستقر)
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.11.1"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.11.1 </a> .
+2013.03.28، الإصدار 0.11.0 (غير مستقر)
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.11.0"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.11.0 </a> .
+22/12/2014، الإصدار 0.10.35 (مستقر)
+<a href="doc/changelogs/CHANGELOG_V010.md#0.10.35"> تم نقلها إلى doc/changelogs/CHANGELOG_V010.md#0.10.35 </a> .
+2014.12.17، الإصدار 0.10.34 (مستقر)
+<a href="doc/changelogs/CHANGELOG_V010.md#0.10.34"> تم نقلها إلى doc/changelogs/CHANGELOG_V010.md#0.10.34 </a> .
+2014.10.20، الإصدار 0.10.33 (مستقر)
+<a href="doc/changelogs/CHANGELOG_V010.md#0.10.33"> تم نقلها إلى doc/changelogs/CHANGELOG_V010.md#0.10.33 </a> .
+2014.09.16، الإصدار 0.10.32 (مستقر)
+<a href="doc/changelogs/CHANGELOG_V010.md#0.10.32"> تم نقله إلى doc/changelogs/CHANGELOG_V010.md#0.10.32 </a> .
+2014.08.19، الإصدار 0.10.31 (مستقر)
+<a href="doc/changelogs/CHANGELOG_V010.md#0.10.31"> تم نقلها إلى doc/changelogs/CHANGELOG_V010.md#0.10.31 </a> .
+2014.07.31، الإصدار 0.10.30 (مستقر)
+<a href="doc/changelogs/CHANGELOG_V010.md#0.10.30"> تم نقلها إلى doc/changelogs/CHANGELOG_V010.md#0.10.30 </a> .
+2014.06.05، الإصدار 0.10.29 (مستقر)
+<a href="doc/changelogs/CHANGELOG_V010.md#0.10.29"> تم نقلها إلى doc/changelogs/CHANGELOG_V010.md#0.10.29 </a> .
+2014.05.01، الإصدار 0.10.28 (مستقر)
+<a href="doc/changelogs/CHANGELOG_V010.md#0.10.28"> تم نقلها إلى doc/changelogs/CHANGELOG_V010.md#0.10.28 </a> .
+2014.05.01، الإصدار 0.10.27 (مستقر)
+<a href="doc/changelogs/CHANGELOG_V010.md#0.10.27"> تم نقلها إلى doc/changelogs/CHANGELOG_V010.md#0.10.27 </a> .
+2014.02.18، الإصدار 0.10.26 (مستقر)
+<a href="doc/changelogs/CHANGELOG_V010.md#0.10.26"> تم نقلها إلى doc/changelogs/CHANGELOG_V010.md#0.10.26 </a> .
+23/01/2014، الإصدار 0.10.25 (مستقر)
+<a href="doc/changelogs/CHANGELOG_V010.md#0.10.25"> تم نقلها إلى doc/changelogs/CHANGELOG_V010.md#0.10.25 </a> .
+2013.12.18، الإصدار 0.10.24 (مستقر)
+<a href="doc/changelogs/CHANGELOG_V010.md#0.10.24"> تم نقلها إلى doc/changelogs/CHANGELOG_V010.md#0.10.24 </a> .
+2013.12.12، الإصدار 0.10.23 (مستقر)
+<a href="doc/changelogs/CHANGELOG_V010.md#0.10.23"> تم نقلها إلى doc/changelogs/CHANGELOG_V010.md#0.10.23 </a> .
+2013.11.12، الإصدار 0.10.22 (مستقر)
+<a href="doc/changelogs/CHANGELOG_V010.md#0.10.22"> تم نقلها إلى doc/changelogs/CHANGELOG_V010.md#0.10.22 </a> .
+2013.10.18، الإصدار 0.10.21 (مستقر)
+<a href="doc/changelogs/CHANGELOG_V010.md#0.10.21"> تم نقلها إلى doc/changelogs/CHANGELOG_V010.md#0.10.21 </a> .
+30/09/2013، الإصدار 0.10.20 (مستقر)
+<a href="doc/changelogs/CHANGELOG_V010.md#0.10.20"> تم نقلها إلى doc/changelogs/CHANGELOG_V010.md#0.10.20 </a> .
+24/09/2013، الإصدار 0.10.19 (مستقر)
+<a href="doc/changelogs/CHANGELOG_V010.md#0.10.19"> تم نقلها إلى doc/changelogs/CHANGELOG_V010.md#0.10.19 </a> .
+2013.09.04، الإصدار 0.10.18 (مستقر)
+<a href="doc/changelogs/CHANGELOG_V010.md#0.10.18"> تم نقلها إلى doc/changelogs/CHANGELOG_V010.md#0.10.18 </a> .
+2013.08.21، الإصدار 0.10.17 (مستقر)
+<a href="doc/changelogs/CHANGELOG_V010.md#0.10.17"> تم نقلها إلى doc/changelogs/CHANGELOG_V010.md#0.10.17 </a> .
+2013.08.16، الإصدار 0.10.16 (مستقر)
+<a href="doc/changelogs/CHANGELOG_V010.md#0.10.16"> تم نقلها إلى doc/changelogs/CHANGELOG_V010.md#0.10.16 </a> .
+25/07/2013، الإصدار 0.10.15 (مستقر)
+<a href="doc/changelogs/CHANGELOG_V010.md#0.10.15"> تم نقلها إلى doc/changelogs/CHANGELOG_V010.md#0.10.15 </a> .
+25/07/2013، الإصدار 0.10.14 (مستقر)
+<a href="doc/changelogs/CHANGELOG_V010.md#0.10.14"> تم نقلها إلى doc/changelogs/CHANGELOG_V010.md#0.10.14 </a> .
+2013.07.09، الإصدار 0.10.13 (مستقر)
+<a href="doc/changelogs/CHANGELOG_V010.md#0.10.13"> تم نقلها إلى doc/changelogs/CHANGELOG_V010.md#0.10.13 </a> .
+2013.06.18، الإصدار 0.10.12 (مستقر)
+<a href="doc/changelogs/CHANGELOG_V010.md#0.10.12"> تم نقلها إلى doc/changelogs/CHANGELOG_V010.md#0.10.12 </a> .
+2013.06.13، الإصدار 0.10.11 (مستقر)
+<a href="doc/changelogs/CHANGELOG_V010.md#0.10.11"> تم نقله إلى doc/changelogs/CHANGELOG_V010.md#0.10.11 </a> .
+2013.06.04، الإصدار 0.10.10 (مستقر)
+<a href="doc/changelogs/CHANGELOG_V010.md#0.10.10"> تم نقلها إلى doc/changelogs/CHANGELOG_V010.md#0.10.10 </a> .
+30/05/2013، الإصدار 0.10.9 (مستقر)
+<a href="doc/changelogs/CHANGELOG_V010.md#0.10.9"> تم نقله إلى doc/changelogs/CHANGELOG_V010.md#0.10.9 </a> .
+24/05/2013، الإصدار 0.10.8 (مستقر)
+<a href="doc/changelogs/CHANGELOG_V010.md#0.10.8"> تم نقله إلى doc/changelogs/CHANGELOG_V010.md#0.10.8 </a> .
+2013.05.17، الإصدار 0.10.7 (مستقر)
+<a href="doc/changelogs/CHANGELOG_V010.md#0.10.7"> تم نقله إلى doc/changelogs/CHANGELOG_V010.md#0.10.7 </a> .
+2013.05.14، الإصدار 0.10.6 (مستقر)
+<a href="doc/changelogs/CHANGELOG_V010.md#0.10.6"> تم نقله إلى doc/changelogs/CHANGELOG_V010.md#0.10.6 </a> .
+23/04/2013، الإصدار 0.10.5 (مستقر)
+<a href="doc/changelogs/CHANGELOG_V010.md#0.10.5"> تم نقلها إلى doc/changelogs/CHANGELOG_V010.md#0.10.5 </a> .
+2013.04.11، الإصدار 0.10.4 (مستقر)
+<a href="doc/changelogs/CHANGELOG_V010.md#0.10.4"> تم نقله إلى doc/changelogs/CHANGELOG_V010.md#0.10.4 </a> .
+2013.04.03، الإصدار 0.10.3 (مستقر)
+<a href="doc/changelogs/CHANGELOG_V010.md#0.10.3"> تم نقله إلى doc/changelogs/CHANGELOG_V010.md#0.10.3 </a> .
+2013.03.28، الإصدار 0.10.2 (مستقر)
+<a href="doc/changelogs/CHANGELOG_V010.md#0.10.2"> تم نقله إلى doc/changelogs/CHANGELOG_V010.md#0.10.2 </a> .
+2013.03.21، الإصدار 0.10.1 (مستقر)
+<a href="doc/changelogs/CHANGELOG_V010.md#0.10.1"> تم نقله إلى doc/changelogs/CHANGELOG_V010.md#0.10.1 </a> .
+2013.03.11، الإصدار 0.10.0 (مستقر)
+<a href="doc/changelogs/CHANGELOG_V010.md#0.10.0"> تم نقله إلى doc/changelogs/CHANGELOG_V010.md#0.10.0 </a> .
+2013.03.06، الإصدار 0.9.12 (غير مستقر)
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.9.12"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.9.12 </a> .
+2013.03.01، الإصدار 0.9.11 (غير مستقر)
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.9.11"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.9.11 </a> .
+2013.02.19، الإصدار 0.9.10 (غير مستقر)
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.9.10"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.9.10 </a> .
+2013.02.07، الإصدار 0.9.9 (غير مستقر)
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.9.9"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.9.9 </a> .
+24/01/2013، الإصدار 0.9.8 (غير مستقر)
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.9.8"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.9.8 </a> .
+2013.01.18، الإصدار 0.9.7 (غير مستقر)
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.9.7"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.9.7 </a> .
+2013.01.11، الإصدار 0.9.6 (غير مستقر)
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.9.6"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.9.6 </a> .
+30/12/2012، الإصدار 0.9.5 (غير مستقر)
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.9.5"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.9.5 </a> .
+2012.12.21، الإصدار 0.9.4 (غير مستقر)
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.9.4"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.9.4 </a> .
+24/10/2012، الإصدار 0.9.3 (غير مستقر)
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.9.3"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.9.3 </a> .
+2012.09.17، الإصدار 0.9.2 (غير مستقر)
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.9.2"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.9.2 </a> .
+2012.08.28، الإصدار 0.9.1 (غير مستقر)
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.9.1"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.9.1 </a> .
+2012.07.20، الإصدار 0.9.0 (غير مستقر)
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.9.0"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.9.0 </a> .
+2013.06.13، الإصدار 0.8.25 (صيانة)
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.8.25"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.8.25 </a> .
+2013.06.04، الإصدار 0.8.24 (صيانة)
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.8.24"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.8.24 </a> .
+2013.04.09، الإصدار 0.8.23 (صيانة)
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.8.23"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.8.23 </a> .
+2013.03.07، الإصدار 0.8.22 (مستقر)
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.8.22"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.8.22 </a> .
+25 فبراير 2013، الإصدار 0.8.21 (مستقر)
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.8.21"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.8.21 </a> .
+2013.02.15، الإصدار 0.8.20 (مستقر)
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.8.20"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.8.20 </a> .
+2013.02.06، الإصدار 0.8.19 (مستقر)
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.8.19"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.8.19 </a> .
+2013.01.18، الإصدار 0.8.18 (مستقر)
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.8.18"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.8.18 </a> .
+2013.01.09، الإصدار 0.8.17 (مستقر)
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.8.17"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.8.17 </a> .
+2012.12.13، الإصدار 0.8.16 (مستقر)
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.8.16"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.8.16 </a> .
+2012.11.26، الإصدار 0.8.15 (مستقر)
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.8.15"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.8.15 </a> .
+25/10/2012، الإصدار 0.8.14 (مستقر)
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.8.14"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.8.14 </a> .
+25/10/2012، الإصدار 0.8.13 (مستقر)
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.8.13"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.8.13 </a> .
+2012.10.12، الإصدار 0.8.12 (مستقر)
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.8.12"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.8.12 </a> .
+27/09/2012، الإصدار 0.8.11 (مستقر)
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.8.11"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.8.11 </a> .
+25/09/2012، الإصدار 0.8.10 (مستقر)
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.8.10"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.8.10 </a> .
+2012.09.11، الإصدار 0.8.9 (مستقر)
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.8.9"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.8.9 </a> .
+22/08/2012، الإصدار 0.8.8 (مستقر)
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.8.8"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.8.8 </a> .
+2012.08.15، الإصدار 0.8.7 (مستقر)
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.8.7"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.8.7 </a> .
+2012.08.07، الإصدار 0.8.6 (مستقر)
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.8.6"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.8.6 </a> .
+2012.08.02، الإصدار 0.8.5 (مستقر)
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.8.5"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.8.5 </a> .
+25/07/2012، الإصدار 0.8.4 (مستقر)
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.8.4"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.8.4 </a> .
+2012.07.19، الإصدار 0.8.3 (مستقر)
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.8.3"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.8.3 </a> .
+2012.07.09، الإصدار 0.8.2 (مستقر)
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.8.2"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.8.2 </a> .
+29/06/2012، الإصدار 0.8.1 (مستقر)
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.8.1"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.8.1 </a> .
+25/06/2012، الإصدار 0.8.0 (مستقر)
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.8.0"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.8.0 </a> .
+2012.06.19، الإصدار 0.7.12 (غير مستقر)
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.7.12"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.7.12 </a> .
+2012.06.15، الإصدار 0.7.11 (غير مستقر)
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.7.11"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.7.11 </a> .
+2012.06.11، الإصدار 0.7.10 (غير مستقر)
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.7.10"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.7.10 </a> .
+2012.05.28، الإصدار 0.7.9 (غير مستقر)
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.7.9"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.7.9 </a> .
+2012.04.18، الإصدار 0.7.8 (غير مستقر)
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.7.8"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.7.8 </a> .
+30/03/2012، الإصدار 0.7.7 (غير مستقر)
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.7.7"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.7.7 </a> .
+2012.03.13، الإصدار 0.7.6 (غير مستقر)
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.7.6"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.7.6 </a> .
+23 فبراير 2012، الإصدار 0.7.5 (غير مستقر)
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.7.5"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.7.5 </a> .
+2012.02.14، الإصدار 0.7.4 (غير مستقر)
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.7.4"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.7.4 </a> .
+2012.02.07، الإصدار 0.7.3 (غير مستقر)
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.7.3"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.7.3 </a> .
+2012.02.01، الإصدار 0.7.2 (غير مستقر)
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.7.2"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.7.2 </a> .
+23/01/2012، الإصدار 0.7.1 (غير مستقر)
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.7.1"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.7.1 </a> .
+2012.01.16، الإصدار 0.7.0 (غير مستقر)
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.7.0"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.7.0 </a> .
+2012.07.10 الإصدار 0.6.20 (صيانة)
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.6.20"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.6.20 </a> .
+2012.06.06 الإصدار 0.6.19 (مستقر)
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.6.19"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.6.19 </a> .
+2012.05.15 الإصدار 0.6.18 (مستقر)
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.6.18"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.6.18 </a> .
+2012.05.04 الإصدار 0.6.17 (مستقر)
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.6.17"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.6.17 </a> .
+2012.04.30 الإصدار 0.6.16 (مستقر)
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.6.16"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.6.16 </a> .
+2012.04.09 الإصدار 0.6.15 (مستقر)
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.6.15"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.6.15 </a> .
+22/03/2012 الإصدار 0.6.14 (مستقر)
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.6.14"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.6.14 </a> .
+2012.03.15 الإصدار 0.6.13 (مستقر)
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.6.13"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.6.13 </a> .
+2012.03.02 الإصدار 0.6.12 (مستقر)
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.6.12"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.6.12 </a> .
+2012.02.17 الإصدار 0.6.11 (مستقر)
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.6.11"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.6.11 </a> .
+2012.02.02، الإصدار 0.6.10 (مستقر)
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.6.10"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.6.10 </a> .
+27/01/2012، الإصدار 0.6.9 (مستقر)
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.6.9"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.6.9 </a> .
+2012.01.19، الإصدار 0.6.8 (مستقر)
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.6.8"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.6.8 </a> .
+2012.01.06، الإصدار 0.6.7 (مستقر)
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.6.7"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.6.7 </a> .
+2011.12.14، الإصدار 0.6.6 (مستقر)
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.6.6"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.6.6 </a> .
+2011.12.04، الإصدار 0.6.5 (مستقر)
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.6.5"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.6.5 </a> .
+2011.12.02، الإصدار 0.6.4 (مستقر)
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.6.4"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.6.4 </a> .
+25/11/2011، الإصدار 0.6.3 (مستقر)
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.6.3"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.6.3 </a> .
+2011.11.18، الإصدار 0.6.2 (مستقر)
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.6.2"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.6.2 </a> .
+2011.11.11، الإصدار 0.6.1 (مستقر)
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.6.1"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.6.1 </a> .
+2011.11.04، الإصدار 0.6.0 (مستقر)
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.6.0"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.6.0 </a> .
+2011.10.21، الإصدار 0.5.10 (غير مستقر)
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.5.10"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.5.10 </a> .
+2011.10.10، الإصدار 0.5.9 (غير مستقر)
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.5.9"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.5.9 </a> .
+2011.09.30، الإصدار 0.5.8 (غير مستقر)
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.5.8"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.5.8 </a> .
+2011.09.16، الإصدار 0.5.7 (غير مستقر)
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.5.7"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.5.7 </a> .
+2011.09.08، الإصدار 0.5.6 (غير مستقر)
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.5.6"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.5.6 </a> .
+2011.08.26، الإصدار 0.5.5 (غير مستقر)
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.5.5"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.5.5 </a> .
+2011.08.12، الإصدار 0.5.4 (غير مستقر)
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.5.4"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.5.4 </a> .
+2011.08.01، الإصدار 0.5.3 (غير مستقر)
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.5.3"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.5.3 </a> .
+22/07/2011، الإصدار 0.5.2 (غير مستقر)
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.5.2"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.5.2 </a> .
+2011.07.14، الإصدار 0.5.1 (غير مستقر)
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.5.1"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.5.1 </a> .
+2011.07.05، الإصدار 0.5.0 (غير مستقر)
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.5.0"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.5.0 </a> .
+2011.09.15، الإصدار 0.4.12 (مستقر)
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.4.12"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.4.12 </a> .
+2011.08.17، الإصدار 0.4.11 (مستقر)
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.4.11"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.4.11 </a> .
+2011.07.19، الإصدار 0.4.10 (مستقر)
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.4.10"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.4.10 </a> .
+29/06/2011، الإصدار 0.4.9 (مستقر)
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.4.9"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.4.9 </a> .
+2011.05.20، الإصدار 0.4.8 (مستقر)
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.4.8"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.4.8 </a> .
+22/04/2011، الإصدار 0.4.7 (مستقر)
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.4.7"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.4.7 </a> .
+2011.04.13، الإصدار 0.4.6 (مستقر)
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.4.6"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.4.6 </a> .
+2011.04.01، الإصدار 0.4.5 (مستقر)
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.4.5"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.4.5 </a> .
+2011.03.26، الإصدار 0.4.4 (مستقر)
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.4.4"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.4.4 </a> .
+2011.03.18، الإصدار 0.4.3 (مستقر)
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.4.3"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.4.3 </a> .
+2011.03.02، الإصدار 0.4.2 (مستقر)
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.4.2"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.4.2 </a> .
+2011.02.19، الإصدار 0.4.1 (مستقر)
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.4.1"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.4.1 </a> .
+2011.02.10، الإصدار 0.4.0 (مستقر)
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.4.0"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.4.0 </a> .
+2011.02.04، الإصدار 0.3.8 (غير مستقر)
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.3.8"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.3.8 </a> .
+27/01/2011، الإصدار 0.3.7 (غير مستقر)
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.3.7"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.3.7 </a> .
+2011.01.21، الإصدار 0.3.6 (غير مستقر)
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.3.6"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.3.6 </a> .
+2011.01.16، الإصدار 0.3.5 (غير مستقر)
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.3.5"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.3.5 </a> .
+2011.01.08، الإصدار 0.3.4 (غير مستقر)
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.3.4"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.3.4 </a> .
+2011.01.02، الإصدار 0.3.3 (غير مستقر)
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.3.3"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.3.3 </a> .
+2010.12.16، الإصدار 0.3.2 (غير مستقر)
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.3.2"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.3.2 </a> .
+2010.11.16، الإصدار 0.3.1 (غير مستقر)
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.3.1"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.3.1 </a> .
+23/10/2010، الإصدار 0.3.0 (غير مستقر)
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.3.0"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.3.0 </a> .
+2010.08.20، الإصدار 0.2.0
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.2.0"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.2.0 </a> .
+13 أغسطس 2010، الإصدار 0.1.104
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.1.104"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.1.104 </a> .
+2010.08.04، الإصدار 0.1.103
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.1.103"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.1.103 </a> .
+25/07/2010، الإصدار 0.1.102
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.1.102"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.1.102 </a> .
+2010.07.16، الإصدار 0.1.101
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.1.101"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.1.101 </a> .
+2010.07.03، الإصدار 0.1.100
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.1.100"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.1.100 </a> .
+21/06/2010، الإصدار 0.1.99
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.1.99"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.1.99 </a> .
+2010.06.11، الإصدار 0.1.98
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.1.98"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.1.98 </a> .
+29/05/2010، الإصدار 0.1.97
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.1.97"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.1.97 </a> .
+21/05/2010، الإصدار 0.1.96
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.1.96"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.1.96 </a> .
+2010.05.13، الإصدار 0.1.95
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.1.95"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.1.95 </a> .
+2010.05.06، الإصدار 0.1.94
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.1.94"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.1.94 </a> .
+29/04/2010، الإصدار 0.1.93
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.1.93"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.1.93 </a> .
+23/04/2010، الإصدار 0.1.92
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.1.92"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.1.92 </a> .
+2010.04.15، الإصدار 0.1.91
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.1.91"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.1.91 </a> .
+2010.04.09، الإصدار 0.1.90
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.1.90"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.1.90 </a> .
+19/03/2010، الإصدار 0.1.33
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.1.33"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.1.33 </a> .
+2010.03.12، الإصدار 0.1.32
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.1.32"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.1.32 </a> .
+2010.03.05، الإصدار 0.1.31
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.1.31"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.1.31 </a> .
+22/02/2010، الإصدار 0.1.30
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.1.30"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.1.30 </a> .
+17 فبراير 2010، الإصدار 0.1.29
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.1.29"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.1.29 </a> .
+2010.02.09، الإصدار 0.1.28
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.1.28"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.1.28 </a> .
+2010.02.03، الإصدار 0.1.27
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.1.27"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.1.27 </a> .
+2010.01.20، الإصدار 0.1.26
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.1.26"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.1.26 </a> .
+2010.01.09، الإصدار 0.1.25
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.1.25"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.1.25 </a> .
+31/12/2009، الإصدار 0.1.24
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.1.24"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.1.24 </a> .
+22/12/2009، الإصدار 0.1.23
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.1.23"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.1.23 </a> .
+19/12/2009، الإصدار 0.1.22
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.1.22"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.1.22 </a> .
+2009.12.06، الإصدار 0.1.21
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.1.21"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.1.21 </a> .
+28/11/2009، الإصدار 0.1.20
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.1.20"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.1.20 </a> .
+28/11/2009، الإصدار 0.1.19
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.1.19"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.1.19 </a> .
+17/11/2009، الإصدار 0.1.18
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.1.18"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.1.18 </a> .
+2009.11.07، الإصدار 0.1.17
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.1.17"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.1.17 </a> .
+2009.11.03، الإصدار 0.1.16
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.1.16"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.1.16 </a> .
+28/10/2009، الإصدار 0.1.15
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.1.15"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.1.15 </a> .
+9 أكتوبر 2009، الإصدار 0.1.14
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.1.14"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.1.14 </a> .
+30/09/2009، الإصدار 0.1.13
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.1.13"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.1.13 </a> .
+24/09/2009، الإصدار 0.1.12
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.1.12"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.1.12 </a> .
+18/09/2009، الإصدار 0.1.11
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.1.11"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.1.11 </a> .
+11/09/2009، الإصدار 0.1.10
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.1.10"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.1.10 </a> .
+2009.09.05، الإصدار 0.1.9
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.1.9"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.1.9 </a> .
+2009.09.04، الإصدار 0.1.8
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.1.8"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.1.8 </a> .
+27/08/2009، الإصدار 0.1.7
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.1.7"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.1.7 </a> .
+22/08/2009، الإصدار 0.1.6
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.1.6"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.1.6 </a> .
+21/08/2009، الإصدار 0.1.5
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.1.5"> تم نقله إلى doc/changelogs/CHANGELOG_V6.md#6.0.0 </a> .
+13 أغسطس 2009، الإصدار 0.1.4
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.1.4"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.1.4 </a> .
+2009.08.06، الإصدار 0.1.3
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.1.3"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.1.3 </a> .
+2009.08.01، الإصدار 0.1.2
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.1.2"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.1.2 </a> .
+27/07/2009، الإصدار 0.1.1
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.1.1"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.1.1 </a> .
+30/06/2009، الإصدار 0.1.0
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.1.0"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.1.0 </a> .
+24/06/2009، الإصدار 0.0.6
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.0.6"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.0.6 </a> .
+18/06/2009، الإصدار 0.0.5
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.0.5"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.0.5 </a> .
+13 يونيو 2009، الإصدار 0.0.4
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.0.4"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.0.4 </a> .
+11/06/2009، الإصدار 0.0.3
+<a href="doc/changelogs/CHANGELOG_ARCHIVE.md#0.0.3"> تم نقله إلى doc/changelogs/CHANGELOG_ARCHIVE.md#0.0.3 </a> .
+@SETLOCAL
+@IF EXIST "%~dp0\node.exe" (
+"%~dp0\node.exe" "%~dp0\node_modules\corepack\dist\corepack.js" %*
+) آخر (
+@SET PATHEXT=%PATHEXT:;.JS;=;%
+node "%~dp0\node_modules\corepack\dist\corepack.js" %*
+)
+@echo off
+setlocal
+تثبيت أدوات إضافية لـ Node.js
+الفصل
+صدى ======================================================
+echo Tools for Node.js Native Modules Installation Script
+صدى ======================================================
+صدى.
+echo سيقوم هذا البرنامج النصي بتثبيت بايثون وأدوات بناء Visual Studio، وهي ضرورية
+استخدم الأمر echo لتجميع وحدات Node.js الأصلية. لاحظ أن Chocolatey ونظام Windows مطلوبان.
+سيتم أيضًا تثبيت تحديثات برنامج Echo.
+صدى.
+سيتطلب هذا حوالي 3 جيجابايت من مساحة القرص الحرة، بالإضافة إلى أي مساحة ضرورية لـ
+قم بتثبيت تحديثات ويندوز. سيستغرق هذا بعض الوقت.
+صدى.
+يرجى إغلاق جميع البرامج المفتوحة طوال مدة التثبيت. إذا
+فشل تثبيت برنامج Echo، يرجى التأكد من تحديث نظام Windows بالكامل، ثم أعد تشغيل جهازك.
+أعد تشغيل هذا البرنامج النصي باستخدام الأمر echo computer. يمكنك العثور على هذا البرنامج النصي في
+echo قائمة ابدأ ضمن Node.js.
+صدى.
+يمكنك إغلاق هذه النافذة للتوقف الآن. تعليمات مفصلة لتثبيت هذه
+تتوفر أدوات الصدى يدويًا فيhttps://github.com/nodejs/node-gyp#on-windows
+صدى.
+يوقف
+الفصل
+REM مقتبس منhttps://github.com/Microsoft/windows-dev-box-setup-scripts/blob/79bbe5bdc4867088b3e074f9610932f8e4e192c2/README.md#legal
+echo استخدام هذا البرنامج النصي يقوم بتنزيل برامج خارجية
+صدى ------------------------------------------------
+سيُوجّه هذا البرنامج النصي إلى Chocolatey لتثبيت الحزم. باستخدام
+عند استخدام برنامج Chocolatey لتثبيت حزمة، فإنك توافق على ترخيصها.
+تطبيق صدى، أو ملفات تنفيذية، أو غيرها من الملفات التي يتم تسليمها إلى جهازك كـ
+يتم تنفيذ عملية تثبيت Chocolatey باستخدام الأمر echo. ويحدث هذا القبول سواء كنت تعرف ذلك أم لا.
+سواءً أكانت شروط الترخيص صحيحة أم لا، اقرأ شروط ترخيص الحزم وافهمها جيدًا.
+يتم تثبيت برنامج echo والتبعيات الخاصة به قبل التثبيت:
+صدى -https://chocolatey.org/packages/chocolatey
+صدى -https://chocolatey.org/packages/python
+صدى -https://chocolatey.org/packages/visualstudio2019-workload-vctools
+صدى.
+يتم توفير هذا النص البرمجي كما هو دون أي ضمانات من أي نوع
+صدى ----------------------------------------------------------------
+قامت شركة إيكو تشوكليتي بتطبيق إجراءات أمنية في عملياتها للمساعدة
+يهدف برنامج إيكو إلى حماية المجتمع من البرامج الضارة أو المقرصنة، ولكن أي استخدام لهذا البرنامج غير مسموح به.
+استخدام برنامج echo على مسؤوليتك الخاصة. يرجى قراءة الشروط القانونية لاستخدام Chocolatey
+وكذلك كيفية صيانة مستودع المجتمع لموقع Chocolatey.org.
+صدى.
+يوقف
+الفصل
+"%SystemRoot%\System32\WindowsPowerShell\v1.0\powershell.exe" -NoProfile -InputFormat None -ExecutionPolicy Bypass -Command Start-Process '%SystemRoot%\System32\WindowsPowerShell\v1.0\powershell.exe' -ArgumentList '-NoProfile -InputFormat None -ExecutionPolicy Bypass -Command [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12; iex ((New-Object System.Net.WebClient).DownloadString(''https://chocolatey.org/install.ps1'')); choco upgrade -y python visualstudio2019-workload-vctools; Read-Host ''اكتب ENTER للخروج'' ' -Verb RunAs
+@echo off
+تأكد من أن Node.js و npm هما أول عنصرين في مسار النظام (PATH).
+set "PATH=%APPDATA%\npm;%~dp0;%PATH%"
+setlocal enabledelayedexpansion
+pushd "%~dp0"
+rem حدد إصدار Node.js.
+set print_version=.\node.exe -p -e "process.versions.node + ' (' + process.arch + ')'"
+for /F "usebackq delims=" %%v in (%print_version%) قم بتعيين الإصدار=%%v
+حذف رسالة الطباعة.
+إذا كان ملف npm.cmd موجودًا (
+echo تم إعداد بيئتك لاستخدام Node.js !version! و npm.
+) آخر (
+echo تم إعداد بيئتك لاستخدام Node.js !version!.
+)
+popd
+endlocal
+rem إذا كنا في دليل Node.js، فقم بالتغيير إلى دليل المستخدم الرئيسي.
+إذا كان "%CD%"=="%~dp0" cd /d "%HOMEDRIVE%%HOMEPATH

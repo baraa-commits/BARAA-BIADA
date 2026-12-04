@@ -1,0 +1,8 @@
+node_modules
+dist
+workspace-data
+.git
+.env
+.env.*
+!.env.example
+.aistudio

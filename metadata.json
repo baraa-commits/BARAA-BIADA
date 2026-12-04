@@ -1,0 +1,6 @@
+{
+  "name": "MotionForge AI",
+  "description": "منصة تحويل أكواد React وRemotion (TSX) إلى فيديوهات موشن جرافيك حقيقية بصيغة MP4 مع محرر موناكو ومعاينة حية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
